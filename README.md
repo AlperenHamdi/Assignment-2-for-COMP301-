@@ -1,6 +1,11 @@
 # COMP301 – gRPC Product Service (Student Starter)
 
-This repository is the starter project for the COMP301 gRPC / Protocol Buffers laboratory.
+### Student Information
+
+- **Name:** Ahmet Alperen Aydın
+- **Student Number:** 20241604016
+- **Course:** COMP301 – Software Architectures
+- **Assignment:** Building a gRPC-Based Product ServiceThis repository is the starter project for the COMP301 gRPC / Protocol Buffers laboratory.
 
 **Important:** The `product.proto` file is intentionally incomplete. You must design and write the messages and service definitions yourself, following the laboratory handout. Do not replace it with a completed solution from another student.
 
@@ -25,12 +30,12 @@ The gRPC and Protobuf versions are pinned in `pom.xml` so all students build aga
 ## Implementation order
 
 1. Complete `src/main/proto/product.proto`.
-   - Declare `syntax = "proto3"`.
-   - Choose the protobuf package and Java package options. Use `com.example.product` as the Java package so the provided source skeletons match.
-   - Enable separate Java files for generated messages.
-   - Define `Product`, `ProductRequest`, `ProductListRequest` and `ProductListResponse`.
-   - Define `ProductService` with `GetProduct`, `GetAvailableProducts` and server-streaming `StreamProducts`.
-   - Choose appropriate field types and unique field numbers based on the handout.
+  - Declare `syntax = "proto3"`.
+  - Choose the protobuf package and Java package options. Use `com.example.product` as the Java package so the provided source skeletons match.
+  - Enable separate Java files for generated messages.
+  - Define `Product`, `ProductRequest`, `ProductListRequest` and `ProductListResponse`.
+  - Define `ProductService` with `GetProduct`, `GetAvailableProducts` and server-streaming `StreamProducts`.
+  - Choose appropriate field types and unique field numbers based on the handout.
 2. Implement `ProductRepository`.
 3. Update `ProductServiceImpl` to extend the generated service base class and implement all RPC methods.
 4. Implement `ProductServer` on port `9090`.
