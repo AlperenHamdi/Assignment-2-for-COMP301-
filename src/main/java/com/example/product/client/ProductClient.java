@@ -32,9 +32,9 @@ public class ProductClient {
             ProductServiceGrpc.ProductServiceBlockingStub stub =
                     ProductServiceGrpc.newBlockingStub(channel);
 
-            System.out.println("Connected to Product Server!");
+            System.out.println("Connected");
 
-            System.out.println("\n===== GET PRODUCT =====");
+            System.out.println("\n GET PRODUCT ");
 
             int[] productIds = {1, 2, 3};
 
@@ -49,7 +49,7 @@ public class ProductClient {
                 printProduct(product);
             }
 
-            System.out.println("\n===== AVAILABLE PRODUCTS =====");
+            System.out.println("\nAVAILABLE PRODUCTS");
 
             ProductListRequest listRequest =
                     ProductListRequest.newBuilder().build();
@@ -61,7 +61,7 @@ public class ProductClient {
                 printProduct(product);
             }
 
-            System.out.println("\n===== NOT FOUND TEST =====");
+            System.out.println("\nNOT FOUND TEST");
 
             try {
 
@@ -83,7 +83,7 @@ public class ProductClient {
                 }
             }
 
-            System.out.println("\n===== DEADLINE TEST =====");
+            System.out.println("\nDEADLINE TEST");
 
             ProductServiceGrpc.ProductServiceBlockingStub deadlineStub =
                     stub.withDeadlineAfter(2, TimeUnit.SECONDS);
@@ -112,7 +112,7 @@ public class ProductClient {
             }
 
 
-            System.out.println("\n===== STREAM PRODUCTS =====");
+            System.out.println("\nSTREAM PRODUCTS");
 
             Iterator<Product> products =
                     stub.streamProducts(listRequest);
